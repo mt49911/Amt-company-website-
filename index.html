@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Abdulhakim Smooth Premium Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Arial', sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#333;
+text-align:center;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+overflow-x:hidden;
+position:relative;
+}
+
+/* Floating particles */
+.particle{
+position:absolute;
+background:rgba(255, 190, 0, 0.3);
+border-radius:50%;
+animation:float 20s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0) translateX(0);}
+50%{transform:translateY(-100vh) translateX(50px);}
+100%{transform:translateY(0) translateX(-50px);}
+}
+
+header{
+padding:40px 20px;
+font-size:32px;
+font-weight:bold;
+color:#222;
+animation:fadeIn 2s ease-in-out;
+display:flex;
+align-items:center;
+gap:15px;
+justify-content:center;
+}
+
+header img{
+width:60px;
+border-radius:15px;
+}
+
+@keyframes fadeIn{
+0%{opacity:0; transform:translateY(-50px);}
+100%{opacity:1; transform:translateY(0);}
+}
+
+.sub{
+font-size:18px;
+margin-top:10px;
+color:#555;
+opacity:0.9;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:40px;
+gap:30px;
+}
+
+.card{
+background:#f9f9f9;
+border-radius:25px;
+padding:30px;
+width:320px;
+box-shadow:0 15px 40px rgba(0,0,0,0.1);
+transition:0.5s;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+transform:translateY(-15px) scale(1.06);
+box-shadow:0 20px 50px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+border-radius:15px;
+margin-bottom:15px;
+object-fit:cover;
+display:block;
+transition:0.5s;
+}
+
+.card img:hover{
+transform:scale(1.05);
+}
+
+.card h2{
+margin-bottom:10px;
+color:#222;
+}
+
+.card p{
+opacity:0.8;
+transition:0.5s;
+}
+
+.price{
+font-size:28px;
+color:#ff7e5f;
+font-weight:bold;
+margin-top:10px;
+}
+
+.order{
+display:inline-block;
+margin-top:15px;
+padding:14px 30px;
+background:#ff7e5f;
+color:white;
+text-decoration:none;
+border-radius:15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.order:hover{
+opacity:0.85;
+transform:scale(1.05);
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 25px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+footer{
+margin-top:50px;
+padding:25px;
+background:#f2f2f2;
+width:100%;
+color:#333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="a_digital_vector_logo_features_an_abstract_letter.png" alt="Logo">
+<div>Abdulhakim Smooth Premium Website</div>
+</header>
+<div class="sub">Clean, bright, and visually stunning websites for schools, businesses & companies</div>
+
+<div class="container">
+
+<div class="card">
+<img src="school.png" alt="School Website">
+<h2>School Website</h2>
+<p>Clean and functional design for schools.</p>
+<div class="price">₦1000</div>
+<a class="order" href="https://wa.me/2348026744352?text=I%20want%20to%20order%20a%20school%20website">Order Now</a>
+</div>
+
+<div class="card">
+<img src="business.png" alt="Business Website">
+<h2>Business Website</h2>
+<p>Bright and professional website for shops and businesses.</p>
+<div class="price">₦2000</div>
+<a class="order" href="https://wa.me/2348026744352?text=I%20want%20to%20order%20a%20business%20website">Order Now</a>
+</div>
+
+<div class="card">
+<img src="company.png" alt="Company Website">
+<h2>Company Website</h2>
+<p>Advanced company website with premium look.</p>
+<div class="price">₦3000</div>
+<a class="order" href="https://wa.me/2348026744352?text=I%20want%20to%20order%20a%20company%20website">Order Now</a>
+</div>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/2348026744352">Chat on WhatsApp</a>
+
+<footer>
+<p>📞 Phone: 08026744352</p>
+<p>📧 Email: abdulhakimmt11@gmail.com</p>
+</footer>
+
+<script>
+// Generate floating particles
+for(let i=0;i<30;i++){
+    let p=document.createElement('div');
+    p.classList.add('particle');
+    p.style.width=Math.random()*15+5+'px';
+    p.style.height=p.style.width;
+    p.style.left=Math.random()*window.innerWidth+'px';
+    p.style.top=Math.random()*window.innerHeight+'px';
+    p.style.animationDuration=(10+Math.random()*10)+'s';
+    p.style.background='rgba(255,190,0,'+Math.random()*0.3+')';
+    document.body.appendChild(p);
+}
+</script>
+
+</body>
+</html>
